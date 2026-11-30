@@ -19,9 +19,9 @@ ext {
 }
 
 dependencies {
-    api project(':mantis-publish:mantis-publish-core')
+    api project(':mantis-publish-core')
 
-    implementation project(':mantis-publish:mantis-publish-netty')
+    implementation project(':mantis-publish-netty')
     implementation "com.netflix.archaius:archaius2-core:$archaiusVersion"
     implementation "com.netflix.archaius:archaius2-guice:$archaiusVersion"
     implementation "com.google.inject:guice:$guiceVersion"

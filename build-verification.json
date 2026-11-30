@@ -1,0 +1,88 @@
+{
+  "environment": {
+    "image": "gradle:8.14-jdk17-jammy (JDK 17.0.21)",
+    "gradle_wrapper": "8.11.1",
+    "command": "./gradlew build akkaTest",
+    "maven_central": "via https://maven-central.storage-download.googleapis.com/maven2/ (Gradle init script on the build host only; not part of the repositories)",
+    "host_notes": [
+      "example.com is pinned in the build container's /etc/hosts: LeaderRedirectionRouteTest (mantis-control-plane-server) resolves it, and DNS lookups of external names hang on the build host. The unmodified monorepo fails that test the same way without the pin."
+    ]
+  },
+  "workspace": {
+    "result": "SUCCESSFUL",
+    "tests": {
+      "tests": 55,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    "modules": {
+      "mantis-discovery-proto": {
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "mantis-publish-core": {
+        "tests": 28,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1
+      },
+      "mantis-publish-netty-guice": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "mantis-publish-netty": {
+        "tests": 24,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    "siblings_checked_out": [
+      "mantis-common"
+    ]
+  },
+  "standalone": {
+    "result": "SUCCESSFUL",
+    "tests": {
+      "tests": 55,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    "modules": {
+      "mantis-discovery-proto": {
+        "tests": 2,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "mantis-publish-core": {
+        "tests": 28,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 1
+      },
+      "mantis-publish-netty-guice": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "mantis-publish-netty": {
+        "tests": 24,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    "siblings_checked_out": [
+      "mantis-common"
+    ],
+    "note": "Other Mantis modules resolved from the published io.mantisrx 5.0.3 artifacts."
+  }
+}

@@ -21,7 +21,7 @@ ext {
 }
 
 dependencies {
-    implementation project(':mantis-publish:mantis-publish-core')
+    implementation project(':mantis-publish-core')
     implementation "io.netty:netty-all:$nettyVersion"
 
     implementation "com.netflix.archaius:archaius2-core:$archaiusVersion"

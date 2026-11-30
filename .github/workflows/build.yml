@@ -1,0 +1,33 @@
+name: Build
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  workspace:
+    name: Build with sibling repositories
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: mantis-publish
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/mantis-common
+          path: mantis-common
+      - uses: actions/setup-java@v4
+        with:
+          distribution: zulu
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build and test
+        working-directory: mantis-publish
+        run: ./gradlew --stacktrace build akkaTest
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results-workspace
+          path: "mantis-publish/**/build/test-results/**/*.xml"

@@ -21,7 +21,7 @@ ext {
 
 dependencies {
     implementation "io.mantisrx:mql-jvm:$mqlVersion"
-    implementation project(":mantis-common-serde")
+    implementation "io.mantisrx:mantis-common-serde:${mantisVersion}"
     api project(":mantis-discovery-proto")
 
     compileOnly libraries.spectatorExtIpc

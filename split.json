@@ -1,0 +1,34 @@
+{
+  "upstream": "https://github.com/Netflix/mantis",
+  "upstream_branch": "master",
+  "upstream_commit": "a62cebaf833a65463b3e0222640701525950e2b7",
+  "upstream_release": "v5.0.3 (latest tag; HEAD is ahead of it)",
+  "repository": "mantis-publish",
+  "kind": "library",
+  "modules": [
+    "mantis-discovery-proto",
+    "mantis-publish-core",
+    "mantis-publish-netty",
+    "mantis-publish-netty-guice"
+  ],
+  "unbuilt_modules": [],
+  "path_renames": {
+    "mantis-discovery-proto/": "mantis-discovery-proto/",
+    "mantis-publish/mantis-publish-core/": "mantis-publish-core/",
+    "mantis-publish/mantis-publish-netty/": "mantis-publish-netty/",
+    "mantis-publish/mantis-publish-netty-guice/": "mantis-publish-netty-guice/",
+    "mantis-publish/README.md": "OVERVIEW.md",
+    "README.md": "UPSTREAM-README.md"
+  },
+  "historical_paths": 163,
+  "requires": [
+    "mantis-common"
+  ],
+  "used_by": [
+    "mantis-connectors",
+    "mantis-server-agent",
+    "mantis-examples",
+    "mantis-testcontainers"
+  ],
+  "workspace_version": "5.0.3"
+}
